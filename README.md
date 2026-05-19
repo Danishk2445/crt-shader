@@ -1,4 +1,7 @@
-# crt_viewer
+<img width="491" height="519" alt="Screenshot_20260519_113215" src="https://github.com/user-attachments/assets/5f2b34a3-76c8-4c79-accb-eed4b5c6c21e" />
+
+
+# crt-viewer
 
 A small native C program that displays an image inside a window with a real
 GLSL CRT shader applied on top: scanlines, barrel curvature, RGB aperture
